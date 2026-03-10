@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Makaná - Contacto</title>
+    <link rel="stylesheet" href="estilos.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+<header>
+  <a href="index.html" class="header-logo">Makaná <span>Pizza</span></a>
+  <input type="checkbox" id="menu-check" class="menu-check" />
+  <label for="menu-check" class="menu-toggle" aria-label="Abrir menú">
+    <span></span><span></span><span></span>
+  </label>
+  <nav>
+    <ul>
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="servicios.html">Servicios</a></li>
+      <li><a href="contacto.html" class="active activo">Contacto</a></li>
+    </ul>
+  </nav>
+</header>
+
+<section class="contacto">
+
+    <h2>Contáctanos</h2>
+
+    <form class="formulario">
+
+        <label for="nombre">Nombre completo</label>
+        <input type="text" id="nombre" name="nombre" required maxlength="30">
+
+        <label for="telefono">Número de teléfono</label>
+        <div class="telefono-field">
+            <span class="codigo">+57</span>
+            <input type="tel" id="telefono" name="telefono" placeholder="" required
+                   oninput="validarTelefono(this)">
+        </div>
+
+        <label for="direccion">Dirección</label>
+        <input type="text" id="direccion" name="direccion" placeholder="Ej: Calle 12 #34-56, Bogotá" required>
+
+        <label for="mensaje">Mensaje de WhatsApp</label>
+        <textarea id="mensaje" name="mensaje" rows="4"></textarea>
+
+        <button type="submit">Enviar</button>
+
+    </form>
+
+</section>
+
+
+<section class="info">
+
+    <h2>Información</h2>
+
+    <p><strong>Dirección:</strong> Calle 6 # 8-37, Ubaté, Cundinamarca</p>
+    <p><strong>Horario:</strong> 1:00 PM a 10:00 PM todos los días</p>
+    <p><strong>Teléfono:</strong> +57 3208476508</p>
+
+</section>
+
+
+<section class="mapa">
+
+    <h2>Ubicación</h2>
+
+    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d7945.4256456526355!2d-73.82555292229004!3d5.307429200000021!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8e40385dd8d1bdb7%3A0x54880cd74614345e!2zTWFrYW7DoSBQaXp6YSBVYmF0w6k!5e0!3m2!1ses-419!2sco!4v1773013997951!5m2!1ses-419!2sco"
+      width="100%" height="400" style="border:0; border-radius:8px;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+</section>
+
+
+<footer>
+  <p>© 2026 Makaná. Todos los derechos reservados.</p>
+  <div class="footer-redes">
+    <a href="https://www.facebook.com/MakanaPizza/?locale=es_LA" class="facebook" title="Facebook" target="_blank" rel="noopener noreferrer"><i class="fab fa-facebook-f"></i></a>
+    <a href="https://www.instagram.com/makanapizza/?hl=es" class="instagram" title="Instagram" target="_blank" rel="noopener noreferrer"><i class="fab fa-instagram"></i></a>
+    <a href="https://api.whatsapp.com/send?phone=573227351470&text=Makan%c3%a1%20Pizza%20Ubate." class="whatsapp" title="WhatsApp" target="_blank" rel="noopener noreferrer"><i class="fab fa-whatsapp"></i></a>
+  </div>
+</footer>
+
+<script>
+function validarTelefono(input) {
+    // Quita cualquier cosa que no sea número
+    input.value = input.value.replace(/\D/g, '');
+
+    // Limita a 10 dígitos
+    if (input.value.length > 10) {
+        input.value = input.value.slice(0, 10);
+    }
+}
+</script>
+
+</body>
+</html>
